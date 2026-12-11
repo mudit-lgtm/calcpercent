@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Discount Calculator — Find Sale Price & Savings Instantly</title>
-  <meta name="description" content="Free discount &amp; GST calculator for Australia. Find sale price, amount saved, GST-inclusive prices &amp; more. Supports AUD, step-by-step working &amp; bulk tables.">
+  <title>Discount &amp; Percent Off Calculator — Sale Price &amp; GST</title>
+  <meta name="description" content="Free discount and percent off calculator. Find the sale price, amount saved, original price or discount %, with optional GST/tax and step-by-step working.">
   <meta name="keywords" content="discount calculator, sale price calculator, percent off calculator, calculate discount, how much is 20% off, original price before discount, double discount calculator, savings calculator">
   <link rel="canonical" href="https://calcpercentage.vercel.app/discount-calculator">
 
-  <meta property="og:title" content="Discount Calculator — Find Sale Price & Savings Instantly">
+  <meta property="og:title" content="Discount &amp; Percent Off Calculator — Sale Price &amp; GST">
   <meta property="og:description" content="Calculate sale price, savings amount, original price or discount % instantly. Supports double discounts, currency selector and bulk comparison tables.">
   <meta property="og:url" content="https://calcpercentage.vercel.app/discount-calculator">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="CalcPercentage">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Discount Calculator — Find Sale Price & Savings Instantly">
+  <meta name="twitter:title" content="Discount &amp; Percent Off Calculator — Sale Price &amp; GST">
   <meta name="twitter:description" content="Free discount calculator — sale price, savings, original price & double discounts. Step-by-step working included.">
 
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%23DA2576'/%3E%3Ctext x='12' y='78' font-size='72' font-family='Arial,sans-serif' font-weight='900' fill='white'%3E%25%3C/text%3E%3C/svg%3E">
@@ -468,10 +468,11 @@
       <a href="/">Home</a>
       <a href="/percentage-increase-calculator">% Increase</a>
       <a href="/percentage-decrease-calculator">% Decrease</a>
-      <a href="/percent-off-calculator">% Off</a>
-      <a href="/discount-calculator" class="active" aria-current="page">🏷️ Discount</a>
-      <a href="/money-percentage-calculator">💰 Money %</a>
-      <a href="/fraction-to-percentage">Fraction→%</a>
+      <a href="/percentage-change-calculator">% Change</a>
+      <a href="/percentage-difference-calculator">% Difference</a>
+      <a href="/percent-error-calculator">% Error</a>
+      <a href="/discount-calculator" class="active" aria-current="page">% Off / Discount</a>
+      <a href="/how-to-calculate-percentage">How-To Guide</a>
     </nav>
     <button class="hamburger" id="hambBtn" aria-label="Open menu" aria-expanded="false" onclick="toggleNav()">
       <span></span><span></span><span></span>
@@ -479,15 +480,13 @@
   </div>
   <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
     <a href="/">🏠 Percentage Calculator (Home)</a>
-    <a href="/discount-calculator" class="active">🏷️ Discount Calculator</a>
-    <a href="/percent-off-calculator">🎯 Percent Off Calculator</a>
-    <a href="/money-percentage-calculator">💰 Money Percentage Calculator</a>
     <a href="/percentage-increase-calculator">📈 Percentage Increase Calculator</a>
     <a href="/percentage-decrease-calculator">📉 Percentage Decrease Calculator</a>
     <a href="/percentage-change-calculator">🔄 Percentage Change Calculator</a>
-    <a href="/fraction-to-percentage">½ Fraction to Percentage</a>
+    <a href="/percentage-difference-calculator">↔️ Percentage Difference Calculator</a>
     <a href="/percent-error-calculator">🔬 Percent Error Calculator</a>
-    <a href="/what-is-percentage">📖 What is a Percentage?</a>
+    <a href="/discount-calculator" class="active">🏷️ Percent Off / Discount Calculator</a>
+    <a href="/how-to-calculate-percentage">📖 How to Calculate Percentage (Guide &amp; Formulas)</a>
   </nav>
 </header>
 
@@ -586,6 +585,16 @@
           </div>
         </div>
 
+        <div class="input-row">
+          <div class="fg">
+            <label for="s-tax">Tax / GST % <span style="font-weight:500;color:var(--gray)">(optional — e.g. 10 for Australian GST)</span></label>
+            <div class="pct-wrap">
+              <input type="number" id="s-tax" class="pct-input" placeholder="0" step="any" min="0" max="100" inputmode="decimal">
+              <span class="pct-suf">%</span>
+            </div>
+          </div>
+        </div>
+
         <!-- Live bar -->
         <div class="live-bar">
           <span class="live-bar-label">Live preview:</span>
@@ -620,6 +629,10 @@
             <div class="rm-item"><div class="rm-label">Original Price</div><div class="rm-val" id="s-meta-orig">—</div></div>
             <div class="rm-item"><div class="rm-label">Discount %</div><div class="rm-val" id="s-meta-pct">—</div></div>
             <div class="rm-item"><div class="rm-label">Savings Ratio</div><div class="rm-val" id="s-meta-ratio">—</div></div>
+          </div>
+          <div class="res-formula" id="s-tax-row" style="display:none">
+            <span class="rf-label">Total incl. tax:</span>
+            <span class="rf-eq" id="s-tax-total">—</span>
           </div>
           <div class="res-formula">
             <span class="rf-label">Formula:</span>
@@ -1003,12 +1016,10 @@
   <div class="link-box">
     <h3>🔗 Related Calculators</h3>
     <ul>
-      <li>Simpler discount tool — <a href="/percent-off-calculator">Percent Off Calculator</a></li>
-      <li>Add sales tax to your price — <a href="/money-percentage-calculator">Money Percentage Calculator (Tax tab)</a></li>
       <li>Price increased after a discount? — <a href="/percentage-increase-calculator">Percentage Increase Calculator</a></li>
       <li>Compare before-and-after prices — <a href="/percentage-change-calculator">Percentage Change Calculator</a></li>
-      <li>Understand the basics — <a href="/what-is-percentage">What is a Percentage?</a></li>
-      <li>All formulas in one place — <a href="/percentage-formula">Percentage Formulas Guide</a></li>
+      <li>Understand the basics — <a href="/how-to-calculate-percentage#what-is">What is a Percentage?</a></li>
+      <li>All formulas in one place — <a href="/how-to-calculate-percentage#more-formulas">Percentage Formulas Guide</a></li>
     </ul>
   </div>
 
@@ -1060,7 +1071,7 @@
 
   <div class="faq-item" onclick="toggleFaq(this)">
     <div class="faq-q">How do I calculate a discount with tax?<span class="faq-ico">+</span></div>
-    <div class="faq-a"><p>Apply the discount first, then add tax. <strong>Total = Original × (1 − Discount% ÷ 100) × (1 + Tax% ÷ 100)</strong>. Example: $100 item, 20% off, 8% tax → $100 × 0.80 = $80 (after discount) → $80 × 1.08 = <strong>$86.40 final price</strong>. Note: in most jurisdictions, tax is applied after the discount — not before. Use our <a href="/money-percentage-calculator">Money Percentage Calculator</a> for combined discount + tax calculations.</p></div>
+    <div class="faq-a"><p>Apply the discount first, then add tax. <strong>Total = Original × (1 − Discount% ÷ 100) × (1 + Tax% ÷ 100)</strong>. Example: $100 item, 20% off, 8% tax → $100 × 0.80 = $80 (after discount) → $80 × 1.08 = <strong>$86.40 final price</strong>. Note: in most jurisdictions, tax is applied after the discount — not before. Enter the tax rate in the optional <strong>Tax / GST %</strong> field of the calculator above for the combined total.</p></div>
   </div>
 
   <div class="faq-item" onclick="toggleFaq(this)">
@@ -1082,31 +1093,30 @@
         <p>Free online percentage calculators for every percentage problem. Fast, accurate, mobile-friendly — no ads blocking your results.</p>
       </div>
       <div class="f-col">
-        <h4>Shopping Calculators</h4>
-        <ul>
-          <li><a href="/discount-calculator">Discount Calculator</a></li>
-          <li><a href="/percent-off-calculator">Percent Off Calculator</a></li>
-          <li><a href="/money-percentage-calculator">Money % Calculator</a></li>
-          <li><a href="/percentage-change-calculator">% Change Calculator</a></li>
-        </ul>
-      </div>
-      <div class="f-col">
-        <h4>More Calculators</h4>
+        <h4>Calculators</h4>
         <ul>
           <li><a href="/">Percentage Calculator</a></li>
-          <li><a href="/percentage-increase-calculator">% Increase</a></li>
-          <li><a href="/percentage-decrease-calculator">% Decrease</a></li>
-          <li><a href="/fraction-to-percentage">Fraction → %</a></li>
-          <li><a href="/percent-error-calculator">% Error</a></li>
+          <li><a href="/percentage-increase-calculator">% Increase Calculator</a></li>
+          <li><a href="/percentage-decrease-calculator">% Decrease Calculator</a></li>
+          <li><a href="/percentage-change-calculator">% Change Calculator</a></li>
+          <li><a href="/percentage-difference-calculator">% Difference Calculator</a></li>
+          <li><a href="/percent-error-calculator">% Error Calculator</a></li>
+          <li><a href="/discount-calculator">% Off / Discount Calculator</a></li>
         </ul>
       </div>
       <div class="f-col">
         <h4>Learn</h4>
         <ul>
-          <li><a href="/what-is-percentage">What is a Percentage?</a></li>
-          <li><a href="/percentage-formula">Percentage Formulas</a></li>
-          <li><a href="/how-to-calculate-percentage">How to Calculate %</a></li>
-          <li><a href="/about">About</a></li>
+          <li><a href="/how-to-calculate-percentage">How to Calculate Percentage</a></li>
+          <li><a href="/how-to-calculate-percentage#what-is">What is a Percentage?</a></li>
+          <li><a href="/how-to-calculate-percentage#more-formulas">Percentage Formulas</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h4>More</h4>
+        <ul>
+          <li><a href="/about">About Us</a></li>
+          <li><a href="/contact">Contact</a></li>
           <li><a href="/privacy-policy">Privacy Policy</a></li>
         </ul>
       </div>
@@ -1247,6 +1257,8 @@
     const save = p * (d / 100);
     const sale = p - save;
     const ratio = (save / p * 100).toFixed(2);
+    const t = parseFloat(document.getElementById('s-tax').value);
+    const hasTax = !isNaN(t) && t > 0;
 
     document.getElementById('s-res-sale').textContent     = fmtM(sale);
     document.getElementById('s-res-sale-sub').textContent = 'After ' + fmtN(d,2) + '% off';
@@ -1263,7 +1275,9 @@
       'Amount saved: ' + fmtM(p) + ' × ' + fmtN(d/100,4) + ' = <strong>' + fmtM(save) + '</strong>',
       'Sale price: ' + fmtM(p) + ' − ' + fmtM(save) + ' = <strong>' + fmtM(sale) + '</strong>',
       'Or directly: ' + fmtM(p) + ' × (1 − ' + fmtN(d/100,4) + ') = ' + fmtM(p) + ' × ' + fmtN(1-d/100,4) + ' = <strong>' + fmtM(sale) + '</strong>'
-    ]);
+    ].concat(hasTax ? ['Add ' + fmtN(t,2) + '% tax after the discount: ' + fmtM(sale) + ' × ' + fmtN(1+t/100,4) + ' = <strong>' + fmtM(sale * (1 + t/100)) + '</strong>'] : []));
+    document.getElementById('s-tax-row').style.display = hasTax ? '' : 'none';
+    if (hasTax) document.getElementById('s-tax-total').textContent = fmtM(sale) + ' × (1 + ' + fmtN(t,2) + '÷100) = ' + fmtM(sale * (1 + t/100));
     showRes('s-res');
   }
 

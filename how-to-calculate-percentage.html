@@ -3,20 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>How to Calculate Percentage — Step-by-Step Guide | Australia</title>
-  <meta name="description" content="Learn how to calculate percentage step by step for Australian students, shoppers &amp; professionals. Covers all formulas, GST, discounts, salary &amp; real-world examples.">
+  <title>How to Calculate Percentage — Formulas &amp; Examples</title>
+  <meta name="description" content="Learn how to calculate percentage step by step: part, percentage, whole, increase, decrease, difference, error and discounts — with formulas and worked examples.">
   <meta name="keywords" content="how to calculate percentage, percentage formula, how to find percentage, calculate percent of a number, percentage increase formula, percentage decrease formula, how to work out percentage, percent calculation examples">
   <link rel="canonical" href="https://calcpercentage.vercel.app/how-to-calculate-percentage">
 
-  <meta property="og:title" content="How to Calculate Percentage — Step-by-Step Guide | Australia">
-  <meta property="og:description" content="Master every type of percentage calculation. All 3 core formulas, percentage increase, decrease, reverse percentage, mental shortcuts, and worked examples.">
+  <meta property="og:title" content="How to Calculate Percentage — Formulas &amp; Examples">
+  <meta property="og:description" content="Learn how to calculate percentage step by step: part, percentage, whole, increase, decrease, difference, error and discounts — with formulas and worked examples.">
   <meta property="og:url" content="https://calcpercentage.vercel.app/how-to-calculate-percentage">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="CalcPercentage">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="How to Calculate Percentage — Step-by-Step Guide">
-  <meta name="twitter:description" content="All percentage formulas explained with step-by-step examples. Find %, find the whole, find the part — plus increase, decrease, change and mental math.">
+  <meta name="twitter:title" content="How to Calculate Percentage — Formulas &amp; Examples">
+  <meta name="twitter:description" content="Learn how to calculate percentage step by step: part, percentage, whole, increase, decrease, difference, error and discounts — with formulas and worked examples.">
 
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%23DA2576'/%3E%3Ctext x='12' y='78' font-size='72' font-family='Arial,sans-serif' font-weight='900' fill='white'%3E%25%3C/text%3E%3C/svg%3E">
   <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%23DA2576'/%3E%3Ctext x='12' y='78' font-size='72' font-family='Arial,sans-serif' font-weight='900' fill='white'%3E%25%3C/text%3E%3C/svg%3E">
@@ -209,7 +209,7 @@
     .sf-code { font-family: 'Courier New', monospace; font-size: 0.79rem; color: #86efac; font-weight: 700; line-height: 1.5; }
 
     /* ===== MAIN CONTENT ===== */
-    .main-content {}
+    .main-content { min-width: 0; }
     .section-block { margin-bottom: 56px; }
     .section-block:last-child { margin-bottom: 0; }
 
@@ -364,7 +364,7 @@
     .hr-line hr { border: none; border-top: 1px solid var(--border); }
 
     @media (max-width: 1024px) {
-      .page-layout { grid-template-columns: 1fr; }
+      .page-layout { grid-template-columns: minmax(0, 1fr); }
       .sidebar { position: static; }
       .formula-grid { grid-template-columns: 1fr 1fr; }
     }
@@ -398,9 +398,10 @@
       <a href="/percentage-increase-calculator">% Increase</a>
       <a href="/percentage-decrease-calculator">% Decrease</a>
       <a href="/percentage-change-calculator">% Change</a>
-      <a href="/percent-off-calculator">% Off</a>
-      <a href="/money-percentage-calculator">💰 Money %</a>
-      <a href="/how-to-calculate-percentage" class="active" aria-current="page">📖 How To</a>
+      <a href="/percentage-difference-calculator">% Difference</a>
+      <a href="/percent-error-calculator">% Error</a>
+      <a href="/discount-calculator">% Off / Discount</a>
+      <a href="/how-to-calculate-percentage" class="active" aria-current="page">How-To Guide</a>
     </nav>
     <button class="hamburger" id="hambBtn" aria-label="Open menu" aria-expanded="false" onclick="toggleNav()">
       <span></span><span></span><span></span>
@@ -408,15 +409,13 @@
   </div>
   <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
     <a href="/">🏠 Percentage Calculator (Home)</a>
-    <a href="/how-to-calculate-percentage" class="active">📖 How to Calculate Percentage</a>
-    <a href="/what-is-percentage">💡 What is a Percentage?</a>
-    <a href="/percentage-formula">📐 Percentage Formulas</a>
     <a href="/percentage-increase-calculator">📈 Percentage Increase Calculator</a>
     <a href="/percentage-decrease-calculator">📉 Percentage Decrease Calculator</a>
     <a href="/percentage-change-calculator">🔄 Percentage Change Calculator</a>
-    <a href="/percent-off-calculator">🏷️ Percent Off Calculator</a>
-    <a href="/money-percentage-calculator">💰 Money Percentage Calculator</a>
-    <a href="/discount-calculator">🛍️ Discount Calculator</a>
+    <a href="/percentage-difference-calculator">↔️ Percentage Difference Calculator</a>
+    <a href="/percent-error-calculator">🔬 Percent Error Calculator</a>
+    <a href="/discount-calculator">🏷️ Percent Off / Discount Calculator</a>
+    <a href="/how-to-calculate-percentage" class="active">📖 How to Calculate Percentage (Guide &amp; Formulas)</a>
   </nav>
 </header>
 
@@ -457,7 +456,8 @@
       <div class="toc-item"><div class="toc-num">9</div><a href="#mental">Mental Math Shortcuts</a></div>
       <div class="toc-item"><div class="toc-num">10</div><a href="#real-world">Real-World Applications</a></div>
       <div class="toc-item"><div class="toc-num">11</div><a href="#mistakes">Common Mistakes</a></div>
-      <div class="toc-item"><div class="toc-num">12</div><a href="#faq">FAQs</a></div>
+      <div class="toc-item"><div class="toc-num">12</div><a href="#more-formulas">More Formulas: Difference, Error, Discount, Compound Interest</a></div>
+      <div class="toc-item"><div class="toc-num">13</div><a href="#faq">FAQs</a></div>
     </div>
   </div>
 </div>
@@ -1042,9 +1042,67 @@
           <li>Price went down → <a href="/percentage-decrease-calculator">Percentage Decrease Calculator</a></li>
           <li>Before-and-after comparison → <a href="/percentage-change-calculator">Percentage Change Calculator</a></li>
           <li>Shopping discount & sale price → <a href="/discount-calculator">Discount Calculator</a></li>
-          <li>Tips, tax, salary → <a href="/money-percentage-calculator">Money Percentage Calculator</a></li>
-          <li>Fraction to % conversion → <a href="/fraction-to-percentage">Fraction to Percentage Calculator</a></li>
+          <li>Fraction to % — divide the top number by the bottom, then × 100, or use the <a href="/">Percentage Calculator</a> (X is what % of Y)</li>
         </ul>
+      </div>
+    </div>
+
+    <hr class="sec-divider">
+
+    <!-- SECTION 12: MORE FORMULAS (merged from the former Percentage Formulas page) -->
+    <div class="section-block" id="more-formulas">
+      <div class="sec-label"><div class="sl-num">12</div> More Formulas</div>
+      <h2 class="section-h">Percentage Difference, Percent Error, Discounts &amp; Compound Interest</h2>
+      <p class="body-p">Beyond the three core formulas, a handful of specialised percentage formulas cover most real-world problems. Each one links to a free calculator that does the arithmetic for you.</p>
+
+      <h3 class="sub-h">Percentage Difference</h3>
+      <p class="body-p">Use percentage difference when two values are peers and neither is the "original". The denominator is the <strong>average</strong> of both values, so the result is the same whichever value you list first.</p>
+      <div class="formula-block">
+        <div class="fb-label">Percentage Difference Formula</div>
+        <span class="fb-code">% Difference = (|V1 − V2| ÷ ((V1 + V2) ÷ 2)) × 100</span>
+        <p class="fb-note">Example: $40 vs $50 → |40 − 50| = 10, average = 45, (10 ÷ 45) × 100 = 22.22%. Use the <a href="/percentage-difference-calculator">Percentage Difference Calculator</a>.</p>
+      </div>
+
+      <h3 class="sub-h">Percent Error</h3>
+      <p class="body-p">Percent error shows how far a measured value is from the accepted (true) value — the standard accuracy check in science labs.</p>
+      <div class="formula-block">
+        <div class="fb-label">Percent Error Formula</div>
+        <span class="fb-code">% Error = (|Experimental − Theoretical| ÷ |Theoretical|) × 100</span>
+        <p class="fb-note">Example: measured 9.5 against a true value of 10 → (0.5 ÷ 10) × 100 = 5%. Use the <a href="/percent-error-calculator">Percent Error Calculator</a>.</p>
+      </div>
+
+      <h3 class="sub-h">Discounts &amp; Sale Prices</h3>
+      <div class="formula-block">
+        <div class="fb-label">Discount Formulas</div>
+        <span class="fb-code">Sale Price = Original × (1 − Discount% ÷ 100)</span>
+        <span class="fb-code">Original Price = Sale Price ÷ (1 − Discount% ÷ 100)</span>
+        <span class="fb-code">Discount % = ((Original − Sale) ÷ Original) × 100</span>
+        <p class="fb-note">Stacked discounts multiply, they don't add: 20% then 10% off $200 = $200 × 0.80 × 0.90 = $144 (28% off, not 30%). Use the <a href="/discount-calculator">Discount Calculator</a>.</p>
+      </div>
+
+      <h3 class="sub-h">Compound Interest</h3>
+      <p class="body-p">Compound interest applies a percentage repeatedly, so each period's interest earns interest of its own.</p>
+      <div class="formula-block">
+        <div class="fb-label">Compound Interest Formula</div>
+        <span class="fb-code">A = P × (1 + r ÷ n)<sup>n×t</sup></span>
+        <p class="fb-note">P = principal, r = annual rate as a decimal, n = compounding periods per year, t = years. Example: $1,000 at 8% for 5 years, compounded annually → $1,000 × 1.08<sup>5</sup> = $1,469.33.</p>
+      </div>
+
+      <h3 class="sub-h">Quick Reference Table</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Problem</th><th>Formula</th><th>Example</th></tr></thead>
+          <tbody>
+            <tr><td>Find the part</td><td class="td-mono">Whole × (% ÷ 100)</td><td class="td-ans td-mono">20% of 80 = 16</td></tr>
+            <tr><td>Find the percentage</td><td class="td-mono">(Part ÷ Whole) × 100</td><td class="td-ans td-mono">16 of 80 = 20%</td></tr>
+            <tr><td>Find the whole</td><td class="td-mono">Part ÷ (% ÷ 100)</td><td class="td-ans td-mono">16 is 20% of 80</td></tr>
+            <tr><td>% increase</td><td class="td-mono">((New − Old) ÷ Old) × 100</td><td class="td-ans td-mono">80 → 100 = +25%</td></tr>
+            <tr><td>% decrease</td><td class="td-mono">((Old − New) ÷ Old) × 100</td><td class="td-ans td-mono">80 → 60 = −25%</td></tr>
+            <tr><td>% difference</td><td class="td-mono">|V1 − V2| ÷ average × 100</td><td class="td-ans td-mono">40 vs 50 = 22.22%</td></tr>
+            <tr><td>% error</td><td class="td-mono">|Exp − Theo| ÷ |Theo| × 100</td><td class="td-ans td-mono">9.5 vs 10 = 5%</td></tr>
+            <tr><td>Sale price</td><td class="td-mono">Original × (1 − D ÷ 100)</td><td class="td-ans td-mono">$120 at 25% off = $90</td></tr>
+          </tbody>
+        </table>
       </div>
     </div>
 
@@ -1098,10 +1156,8 @@
         <li><a href="/percentage-increase-calculator"><span class="sc-icon">📈</span> % Increase</a></li>
         <li><a href="/percentage-decrease-calculator"><span class="sc-icon">📉</span> % Decrease</a></li>
         <li><a href="/percentage-change-calculator"><span class="sc-icon">🔄</span> % Change</a></li>
-        <li><a href="/percent-off-calculator"><span class="sc-icon">🎯</span> Percent Off</a></li>
-        <li><a href="/discount-calculator"><span class="sc-icon">🏷️</span> Discount Calculator</a></li>
-        <li><a href="/money-percentage-calculator"><span class="sc-icon">💰</span> Money % Calculator</a></li>
-        <li><a href="/fraction-to-percentage"><span class="sc-icon">½</span> Fraction → %</a></li>
+        <li><a href="/percentage-difference-calculator"><span class="sc-icon">↔️</span> % Difference</a></li>
+        <li><a href="/discount-calculator"><span class="sc-icon">🏷️</span> % Off / Discount</a></li>
         <li><a href="/percent-error-calculator"><span class="sc-icon">🔬</span> % Error</a></li>
       </ul>
     </div>
@@ -1110,8 +1166,8 @@
     <div class="sidebar-card pink-card">
       <div class="sc-head">📚 Learn More</div>
       <ul class="sc-list">
-        <li><a href="/what-is-percentage"><span class="sc-icon">💡</span> What is a Percentage?</a></li>
-        <li><a href="/percentage-formula"><span class="sc-icon">📐</span> Percentage Formulas</a></li>
+        <li><a href="#what-is"><span class="sc-icon">💡</span> What is a Percentage?</a></li>
+        <li><a href="#more-formulas"><span class="sc-icon">📐</span> Percentage Formulas</a></li>
       </ul>
     </div>
 
@@ -1215,29 +1271,27 @@
         <h4>Calculators</h4>
         <ul>
           <li><a href="/">Percentage Calculator</a></li>
-          <li><a href="/percentage-increase-calculator">% Increase</a></li>
-          <li><a href="/percentage-decrease-calculator">% Decrease</a></li>
-          <li><a href="/percentage-change-calculator">% Change</a></li>
-          <li><a href="/percent-off-calculator">% Off</a></li>
-          <li><a href="/discount-calculator">Discount</a></li>
-        </ul>
-      </div>
-      <div class="f-col">
-        <h4>More Tools</h4>
-        <ul>
-          <li><a href="/money-percentage-calculator">Money % Calculator</a></li>
-          <li><a href="/fraction-to-percentage">Fraction → %</a></li>
-          <li><a href="/percentage-difference-calculator">% Difference</a></li>
-          <li><a href="/percent-error-calculator">% Error</a></li>
+          <li><a href="/percentage-increase-calculator">% Increase Calculator</a></li>
+          <li><a href="/percentage-decrease-calculator">% Decrease Calculator</a></li>
+          <li><a href="/percentage-change-calculator">% Change Calculator</a></li>
+          <li><a href="/percentage-difference-calculator">% Difference Calculator</a></li>
+          <li><a href="/percent-error-calculator">% Error Calculator</a></li>
+          <li><a href="/discount-calculator">% Off / Discount Calculator</a></li>
         </ul>
       </div>
       <div class="f-col">
         <h4>Learn</h4>
         <ul>
-          <li><a href="/how-to-calculate-percentage">How to Calculate %</a></li>
-          <li><a href="/what-is-percentage">What is a Percentage?</a></li>
-          <li><a href="/percentage-formula">Percentage Formulas</a></li>
-          <li><a href="/about">About</a></li>
+          <li><a href="/how-to-calculate-percentage">How to Calculate Percentage</a></li>
+          <li><a href="/how-to-calculate-percentage#what-is">What is a Percentage?</a></li>
+          <li><a href="/how-to-calculate-percentage#more-formulas">Percentage Formulas</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h4>More</h4>
+        <ul>
+          <li><a href="/about">About Us</a></li>
+          <li><a href="/contact">Contact</a></li>
           <li><a href="/privacy-policy">Privacy Policy</a></li>
         </ul>
       </div>
