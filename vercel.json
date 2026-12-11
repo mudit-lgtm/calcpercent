@@ -3,93 +3,63 @@
   "trailingSlash": false,
   "redirects": [
     {
-      "source": "/about/",
-      "destination": "/about",
+      "source": "/index",
+      "destination": "/",
       "permanent": true
     },
     {
-      "source": "/percentage-increase-calculator/",
-      "destination": "/percentage-increase-calculator",
+      "source": "/index.htm",
+      "destination": "/",
       "permanent": true
     },
     {
-      "source": "/percentage-decrease-calculator/",
-      "destination": "/percentage-decrease-calculator",
+      "source": "/index.html",
+      "destination": "/",
       "permanent": true
     },
     {
-      "source": "/percentage-change-calculator/",
-      "destination": "/percentage-change-calculator",
-      "permanent": true
-    },
-    {
-      "source": "/percentage-difference-calculator/",
-      "destination": "/percentage-difference-calculator",
-      "permanent": true
-    },
-    {
-      "source": "/percent-error-calculator/",
-      "destination": "/percent-error-calculator",
-      "permanent": true
-    },
-    {
-      "source": "/percent-off-calculator/",
-      "destination": "/percent-off-calculator",
-      "permanent": true
-    },
-    {
-      "source": "/contact/",
-      "destination": "/contact",
-      "permanent": true
-    },
-    {
-      "source": "/discount-calculator/",
+      "source": "/percent-off-calculator",
       "destination": "/discount-calculator",
       "permanent": true
     },
     {
-      "source": "/fraction-to-percentage/",
-      "destination": "/fraction-to-percentage",
+      "source": "/percentage-off-calculator",
+      "destination": "/discount-calculator",
       "permanent": true
     },
     {
-      "source": "/how-to-calculate-percentage/",
+      "source": "/money-percentage-calculator",
+      "destination": "/discount-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/percentage-formula",
       "destination": "/how-to-calculate-percentage",
       "permanent": true
     },
     {
-      "source": "/money-percentage-calculator/",
-      "destination": "/money-percentage-calculator",
+      "source": "/what-is-percentage",
+      "destination": "/how-to-calculate-percentage",
       "permanent": true
     },
     {
-      "source": "/percentage-formula/",
-      "destination": "/percentage-formula",
+      "source": "/fraction-to-percentage",
+      "destination": "/",
       "permanent": true
     },
     {
-      "source": "/privacy-policy/",
-      "destination": "/privacy-policy",
+      "source": "/what-percentage-of",
+      "destination": "/",
       "permanent": true
     },
     {
-      "source": "/what-percentage-of/",
-      "destination": "/what-percentage-of",
+      "source": "/percentage-of-number",
+      "destination": "/",
       "permanent": true
     },
     {
-      "source": "/what-is-percentage/",
-      "destination": "/what-is-percentage",
-      "permanent": true
-    },
-    {
-      "source": "/sales-percentage-calculator/",
-      "destination": "/sales-percentage-calculator",
-      "permanent": true
-    },
-    {
-      "source": "/percentage-of-number/",
-      "destination": "/percentage-of-number",
+      "source": "/sales-percentage-calculator",
+      "destination": "/",
       "permanent": true
     }
   ],
@@ -106,20 +76,12 @@
           "value": "SAMEORIGIN"
         },
         {
-          "key": "Cache-Control",
-          "value": "public, max-age=3600"
-        },
-        {
-          "key": "X-Robots-Tag",
-          "value": "index, follow"
-        },
-        {
-          "key": "X-XSS-Protection",
-          "value": "1; mode=block"
-        },
-        {
           "key": "Referrer-Policy",
           "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600"
         }
       ]
     },
