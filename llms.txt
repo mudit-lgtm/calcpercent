@@ -1,0 +1,15 @@
+# CalcPercentage
+
+> Free percentage calculators for Australians: percentage, increase, decrease, change, difference, percent error, and discount/GST. All calculations run in the browser.
+
+## Calculators
+- [Percentage Calculator](https://calcpercentage.vercel.app/): X% of Y, X is what % of Y, % change, increase/decrease a number
+- [Percentage Increase Calculator](https://calcpercentage.vercel.app/percentage-increase-calculator)
+- [Percentage Decrease Calculator](https://calcpercentage.vercel.app/percentage-decrease-calculator)
+- [Percentage Change Calculator](https://calcpercentage.vercel.app/percentage-change-calculator)
+- [Percentage Difference Calculator](https://calcpercentage.vercel.app/percentage-difference-calculator)
+- [Percent Error Calculator](https://calcpercentage.vercel.app/percent-error-calculator)
+- [Discount & GST Calculator](https://calcpercentage.vercel.app/discount-calculator)
+
+## Guide
+- [How to Calculate Percentage](https://calcpercentage.vercel.app/how-to-calculate-percentage): formulas, steps and worked examples
